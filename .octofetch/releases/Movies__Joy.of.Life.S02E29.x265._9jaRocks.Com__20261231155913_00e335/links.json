@@ -1,0 +1,19 @@
+{
+  "destination": "release",
+  "tag": "co-releases-v1-8460",
+  "folder": "Movies__Joy.of.Life.S02E29.x265._9jaRocks.Com__20261231155913_00e335",
+  "base_name": "Movies__Joy.of.Life.S02E29.x265._9jaRocks.Com__20261231155913_00e335.mkv",
+  "is_split": false,
+  "part_count": 1,
+  "release_url": "https://github.com/hibye1405/Cloud-Downloads-4/releases/tag/co-releases-v1-8460",
+  "files": [
+    {
+      "name": "Movies__Joy.of.Life.S02E29.x265._9jaRocks.Com__20261231155913_00e335.mkv",
+      "url": "https://github.com/hibye1405/Cloud-Downloads-4/releases/download/co-releases-v1-8460/Movies__Joy.of.Life.S02E29.x265._9jaRocks.Com__20261231155913_00e335.mkv",
+      "api_url": "https://api.github.com/repos/hibye1405/Cloud-Downloads-4/releases/assets/978920952",
+      "id": 978920952,
+      "size": 130519813,
+      "download_count": 0
+    }
+  ]
+}
